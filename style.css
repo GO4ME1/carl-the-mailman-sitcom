@@ -1,0 +1,7 @@
+body { font-family: 'Roboto', sans-serif; background-color: #f0f8ff; color: #333; margin: 0; padding: 0; }
+header { text-align: center; padding: 20px; background: linear-gradient(135deg, #ff6b35, #ff006e); color: white; }
+h1 { font-size: 2.5em; }
+.content { padding: 20px; }
+.hero { margin: 20px 0; }
+.cta { background-color: #ff6b35; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+footer { text-align: center; padding: 10px; background-color: #333; color: white; }
